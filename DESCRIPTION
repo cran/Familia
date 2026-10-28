@@ -1,7 +1,7 @@
 Package: Familia
 Title: 'shiny' Application for Population Structure and Ancestry
         Assessments
-Version: 2.0.0
+Version: 2.2.0
 Authors@R: 
     c(
               person("Josue", "Chinchilla-Vargas",
@@ -19,7 +19,8 @@ Description: Provides a 'shiny' web application developed by the Breeding Insigh
             command-line tools. Pedigree validation, Mendelian error analysis and
             parentage assignment build on the 'BIGpopA' package
             (<https://CRAN.R-project.org/package=BIGpopA>) and support diploid and
-            polyploid data. Ancestry estimation uses
+            polyploid data. Genotypes can be uploaded as dosage tables, VCF files,
+            or 'PLINK' .ped files. Ancestry estimation uses
             the sparse non-negative matrix
             factorization method of Frichot et al. (2014) <doi:10.1534/genetics.113.160572>
             as implemented in the 'LEA' package by Frichot and Francois (2015)
@@ -33,18 +34,19 @@ BugReports: https://github.com/Breeding-Insight/Familia/issues
 Encoding: UTF-8
 Depends: R (>= 4.4.0)
 biocViews:
-Imports: BIGpopA (>= 2.0.0), bs4Dash, config, curl, data.table, dplyr,
+Imports: BIGpopA (>= 2.2.0), bs4Dash, config, curl, data.table, dplyr,
         DT, ggplot2, golem, httr, openxlsx, RColorBrewer, scales,
         shiny, shinydisconnect, shinyjs, shinyWidgets, tibble, tidyr,
         vcfR (>= 1.15.0), withr, zip
-Suggests: LEA, spelling, testthat
+Suggests: knitr, LEA, rmarkdown, spelling, svglite, testthat
+VignetteBuilder: knitr
 Language: en-US
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-08-24 13:29:37 UTC; josue.chinchilla
+Packaged: 2026-10-27 19:09:54 UTC; josue.chinchilla
 Author: Josue Chinchilla-Vargas [aut, cre],
   Alexander M. Sandercock [aut],
   Breeding Insight Team [aut]
 Maintainer: Josue Chinchilla-Vargas <josue.chinchilla@ufl.edu>
 Repository: CRAN
-Date/Publication: 2026-08-24 15:50:11 UTC
+Date/Publication: 2026-10-28 10:30:33 UTC
